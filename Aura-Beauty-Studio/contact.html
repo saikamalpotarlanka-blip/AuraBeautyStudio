@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Aura Beauty Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html">AURA <span>BEAUTY STUDIO</span></a><button
+            class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a
+                href="services.html">Services</a><a href="bridal.html">Bridal</a><a href="offers.html">Offers</a><a
+                href="gallery.html">Gallery</a><a class="active" href="contact.html">Contact</a></nav><a
+            class="header-cta" href="#booking">Book Now</a>
+    </header>
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>Contact &amp; Booking</h1>
+            <p>Send an enquiry for a beauty appointment or wedding booking.</p>
+        </section>
+        <section class="section contact-layout">
+            <div>
+                <h2>Visit or contact us</h2>
+                <p><strong>Phone / WhatsApp:</strong> Add your number.</p>
+                <p><strong>Location:</strong> Add the parlour address or Google Maps link.</p>
+                <p><strong>Instagram:</strong> Add the official Instagram profile.</p>
+                <p class="note">Replace the sample details before publishing.</p>
+            </div>
+            <form id="booking" class="booking-form">
+                <h2>Appointment enquiry</h2><label>Your name<input id="customer-name"
+                        required></label><label>Service<select id="customer-service">
+                        <option>Bridal makeup</option>
+                        <option>Party makeup</option>
+                        <option>Hair styling</option>
+                        <option>Beauty / skincare</option>
+                        <option>Other</option>
+                    </select></label><label>Preferred date<input id="customer-date"
+                        type="date"></label><label>Message<textarea id="customer-message" rows="4"
+                        placeholder="Tell us about your event or service"></textarea></label><button class="button"
+                    type="submit">Continue to WhatsApp</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer"><strong>AURA BEAUTY STUDIO</strong><small>© <span id="year"></span> Aura Beauty
+            Studio.</small></footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
